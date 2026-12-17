@@ -25,7 +25,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:24px 0;color:var
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@600;800&display=swap"><link rel="stylesheet" href="../style.css"></head><body>
 <nav class="w"><b>Eternal Forge Engine</b><a href="../">Eternal Forge home</a><a href="#features">Features</a><a href="#progress">Progress</a><a href="#demo">Demo</a></nav>
 <main class="w">
-<h1>Build your worlds in Eternal Forge</h1>
+<div class="eye small"></div><h1>Build your worlds in Eternal Forge</h1>
 <p>A custom 3D game engine: sculpt terrain, light it, script it in C#, animate your characters and build your game.</p>
 <a class="btn" href="#demo">Get the public demo</a>
 <div class="tabs" id="tabs"></div>
@@ -76,4 +76,4 @@ const P=[["Whole editor",null,"Pick a panel to take a look around the editor."],
 P.forEach(([n,r,c],i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',!i);
 b.onclick=()=>{[...tabs.children].forEach(x=>x.setAttribute('aria-pressed',x===b));cap.textContent=c;hl.style.display=r?'block':'none';
 if(r)['left','top','width','height'].forEach((k,j)=>hl.style[k]=r[j]+'%')};tabs.append(b)});
-</script></body></html>
+</script><script src="../eye.js"></script></body></html>
