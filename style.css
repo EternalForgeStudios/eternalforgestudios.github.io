@@ -32,3 +32,13 @@ nav{border-bottom:1px solid var(--line)}
 .d[href]:hover::after,.d:focus-visible::after{transform:scaleX(1)}
 .d:active,.btn:active{scale:.96}
 .btn{color:#fff;letter-spacing:.12em;padding:16px 36px}.btn:hover{box-shadow:0 0 30px #1e90ff99}
+/* v5 */
+.doors{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.doors.one{grid-template-columns:minmax(260px,420px)}
+.d{--mx:50%;--my:50%;transform-style:preserve-3d;transition:transform .15s,background .2s,box-shadow .2s}
+.d[href]{background:radial-gradient(240px circle at var(--mx) var(--my),#2a6dff55,transparent 70%),#030a1ccc}
+.tag{display:inline-block;margin-top:12px;font:600 .8rem Oxanium,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8cd1ff;border:1px solid #1e90ff;padding:3px 12px;border-radius:3px;font-style:normal}
+.boot{font:600 .85rem Oxanium,monospace;letter-spacing:.2em;color:#4aa8ff!important;text-transform:uppercase;min-height:1.5em}
+.boot::after{content:"▌";animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.doors::before{content:"";position:fixed;left:0;right:0;height:120px;top:-120px;background:linear-gradient(transparent,#1e90ff22,transparent);animation:scan 7s linear infinite;pointer-events:none}
+@keyframes scan{to{top:100%}}
+@media(prefers-reduced-motion:reduce){.doors::before,.boot::after{animation:none}}

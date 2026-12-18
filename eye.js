@@ -90,3 +90,10 @@ addEventListener('pageshow',e=>{if(e.persisted)play(0,1)});
 document.querySelectorAll('a[href]').forEach(a=>{const u=a.getAttribute('href');if(u[0]==='#'||a.origin!==location.origin)return;
 a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();play(1,0,()=>{sessionStorage.setItem('efe',1);location.href=a.href})})});
 })();
+// cards: light follows the cursor, panels tilt toward it
+document.querySelectorAll('.d[href]').forEach(d=>{
+d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.x)/r.width,y=(e.clientY-r.y)/r.height;d.style.setProperty('--mx',x*100+'%');d.style.setProperty('--my',y*100+'%');d.style.transform=`perspective(700px) rotateX(${(.5-y)*9}deg) rotateY(${(x-.5)*12}deg) translateY(-6px)`});
+d.addEventListener('pointerleave',()=>d.style.transform='')});
+// boot text on the main page
+const bt=document.getElementById('boot');if(bt){const lines=['Initializing core...','Optical sensor online','Eternal Forge ready'];let li=0,ci=0;
+(function type(){const l=lines[li];bt.textContent=l.slice(0,++ci);if(ci<l.length)return setTimeout(type,35);if(li<lines.length-1){setTimeout(()=>{li++;ci=0;type()},550)}})()}
