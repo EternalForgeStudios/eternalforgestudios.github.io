@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": "0.0.15",
+      "date": "2026-12-25",
+      "notes": "What changed in this version.\n- Engine Versions window\n- Fixes",
+      "url": "https://github.com/EternalForgeStudios/eternalforgestudios.github.io/releases/download/v0.0.15/EternalForge-0.0.15.zip",
+      "sha256": ""
+    },
+    {
+      "version": "0.0.14",
+      "date": "2026-12-18",
+      "notes": "Public demo.",
+      "url": "https://github.com/EternalForgeStudios/eternalforgestudios.github.io/releases/download/v0.0.14/EternalForge-0.0.14.zip",
+      "sha256": ""
+    }
+  ]
+}
