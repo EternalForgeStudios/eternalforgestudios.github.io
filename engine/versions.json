@@ -1,0 +1,11 @@
+{
+  "versions": [
+    {
+      "version": "0.0.14",
+      "date": "2026-12-18",
+      "notes": "Public demo.",
+      "url": "https://github.com/EternalForgeStudios/eternalforgestudios.github.io/releases/download/v0.0.14/EternalForge-0.0.14-win64.zip",
+      "sha256": ""
+    }
+  ]
+}
